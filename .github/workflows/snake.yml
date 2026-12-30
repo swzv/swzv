@@ -1,0 +1,35 @@
+name: Generate Snake
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Generate snake SVGs
+        uses: Platane/snk/svg-only@v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake.svg?color_snake=#52525c&color_dots=#ebedf0,#d4d4d8,#a1a1aa,#52525c,#18181b
+            dist/snake-dark.svg?color_snake=#fafafa&color_dots=#161b22,#30363d,#6e7681,#c9d1d9,#f0f6fc
+
+      - name: Publish to output branch
+        uses: crazy-max/ghaction-github-pages@v5.1.0
+        with:
+          target_branch: output
+          build_dir: dist
+          jekyll: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
