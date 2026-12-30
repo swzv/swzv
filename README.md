@@ -18,7 +18,7 @@
   <a href="https://kobr4.xyz"><img src="https://img.shields.io/badge/Portfolio-kobr4.xyz-fafafa?style=for-the-badge&amp;labelColor=09090b&amp;logo=vercel&amp;logoColor=09090b" alt="Portfolio: kobr4.xyz" /></a>
   <a href="https://x.com/swzvgg"><img src="https://img.shields.io/badge/X-@swzvgg-fafafa?style=for-the-badge&amp;labelColor=09090b&amp;logo=x&amp;logoColor=09090b" alt="X: @swzvgg" /></a>
   <a href="https://instagram.com/szwvg"><img src="https://img.shields.io/badge/Instagram-@szwvg-fafafa?style=for-the-badge&amp;labelColor=09090b&amp;logo=instagram&amp;logoColor=09090b" alt="Instagram: @szwvg" /></a>
-  <a href="https://discord.com/users/856935397133516842"><img src="https://img.shields.io/badge/Discord-Connect-fafafa?style=for-the-badge&amp;labelColor=09090b&amp;logo=discord&amp;logoColor=09090b" alt="Discord" /></a>
+  <a href="https://discord.com/users/1259926188265308372"><img src="https://img.shields.io/badge/Discord-Connect-fafafa?style=for-the-badge&amp;labelColor=09090b&amp;logo=discord&amp;logoColor=09090b" alt="Discord" /></a>
   <a href="mailto:kobr4v@gmail.com"><img src="https://img.shields.io/badge/Email-kobr4v@gmail.com-fafafa?style=for-the-badge&amp;labelColor=09090b&amp;logo=gmail&amp;logoColor=09090b" alt="Email: kobr4v@gmail.com" /></a>
 </p>
 
